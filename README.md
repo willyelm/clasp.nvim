@@ -99,7 +99,7 @@ clasp only covers what Neovim lacks. These work without it:
 ## Install (vim pack)
 
 ```lua
-vim.pack.add({ "https://github.com/willyelm/clasp.nvim" })
+vim.pack.add({ "https://github.com/willyelm/clasp" })
 require("clasp").setup()
 ```
 
@@ -107,7 +107,7 @@ require("clasp").setup()
 
 ```lua
 {
-  "willyelm/clasp.nvim",
+  "willyelm/clasp",
   config = function()
     require("clasp").setup()
   end,
