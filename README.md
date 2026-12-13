@@ -150,6 +150,7 @@ require("clasp").setup({
     },
     bs = true, -- <BS> inside an empty pair deletes both
     cr = true, -- <CR> between a pair (or tags) opens an indented line
+    complete = true, -- <CR> on a selected completion item accepts it (needs cr)
     template = true, -- JS/TS: `${` in a quoted string makes it a template literal
   },
   surround = {

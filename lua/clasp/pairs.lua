@@ -120,6 +120,12 @@ end
 
 -- Split `(|)` or `<div>|</div>` onto three lines with the cursor on the indented middle one.
 local function enter()
+	if config.options.pairs.complete then
+		local info = vim.fn.complete_info({ "mode", "selected" })
+		if info.mode ~= "" and info.selected ~= -1 then
+			return "<C-y>"
+		end
+	end
 	if not enabled() then
 		return "<CR>"
 	end

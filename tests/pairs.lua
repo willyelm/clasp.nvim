@@ -91,6 +91,8 @@ case("lua", "local t = ", "{<CR>a", "local t = {\n  a|\n}")
 -- Indentation is the filetype's own indentexpr (here Neovim's built-in one aligns with the `(`).
 case("typescriptreact", "const a = (", "<lt>div><CR>x", "const a = (<div>\n           x|\n           </div>)", ")")
 case("lua", "x = 1", "<CR>y", "x = 1\ny|")
+-- <CR> accepts a selected completion item
+case("lua", "foobar foobaz\nfo", "<C-n><CR>", "foobar foobaz\nfoobar|")
 -- self-closing: `/` in an empty element collapses it, <BS> on that `/` reopens it
 case("typescriptreact", "const a = (", "<lt>Foo>/", "const a = (<Foo />|)", ")")
 case("typescriptreact", "const a = (", '<lt>Foo a="1">/', 'const a = (<Foo a="1" />|)', ")")

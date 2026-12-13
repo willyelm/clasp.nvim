@@ -38,6 +38,8 @@ local M = {
 			bs = true,
 			-- <CR> between a pair (or `<div>|</div>`) opens an indented line between them.
 			cr = true,
+			-- <CR> with a completion item selected accepts it (<C-y>) instead.
+			complete = true,
 			-- JS/TS: `${` typed in a "…" or '…' string turns it into a template literal.
 			template = true,
 		},
