@@ -1,5 +1,16 @@
 # Changelog
 
+
+## [0.2.0] - 2026-12-13
+
+### New
+
+- accept a selected completion item on <CR>
+
+### Changed
+
+- docs: fix install urls
+
 ## [0.1.0] - 2026-10-05
 
 ### New
